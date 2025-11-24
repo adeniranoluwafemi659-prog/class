@@ -1,0 +1,132 @@
+/* Global style*/
+
+* {
+    margin : 0;
+    padding :0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin: 0;
+}
+
+/* navigation bar styling*/
+
+.navbar {
+    background-color: #22dd33;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.navbar ul{
+    list-style: none;
+    display:flex;
+    padding: 0;
+    margin: 0;
+}
+.navbar li{
+    margin-right:20px ;
+}
+
+.navbar a {
+    text-decoration: none;
+    color:#ffff;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+.navbar a:hover{
+    color: gold;
+}
+
+.company-info {
+    display:flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.company-info i{
+    background-image: url(heart.jpg);
+    font-size: 24px;
+    color:#ffff;
+    margin-right: 10px;
+}
+
+
+.company-name{
+    font-size: 18px;
+    color:aqua;
+    font-weight: bold;
+}
+
+
+/*style.css for the registration form*/
+.reg{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #00ff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+
+}
+.container{
+    background: #ffffff;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    width: 400px;
+}
+
+h1{
+    text-align: center;
+    color: aqua;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+label{
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 6px;
+    font-weight: bold;
+    color: blue;
+}
+
+input, select, textarea{
+     width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #00ff;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea{
+    resize: none;
+    height: 80px;
+}
+
+.btn-group{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius:4px;
+    background: #00ff;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #000000;
+}
+
