@@ -1,33 +1,333 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>bright foundation</title>
-	<link rel="stylesheet" type="text/css" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Robotek — robotics, AI, and computer vision portfolio" />
+  <title><B class="TEC-ROBOTIC"></B>, AI & Computer Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-	<nav class="navbar">
-        <ul>
-            <li><a href=index.html>home</a></li>
-            <li><a href="Regestration page.html">regesteration</a></li>
-            <li><a href="#">login</a></li>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Robotek home">
+        <span class="brand-logo" aria-hidden="true">🤖</span>
+        <span class="brand-text">B.TEC</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#stack">Tech Stack</a></li>
+          <li><a href="#contact" class="btn btn-primary">Contact</a></li>
         </ul>
-        <div class="company_info">
-            <i class="incon">
-                <img src="heart.jpg" height="20px" width="20">
-        </i>
-            <span class="company-name">T&K STORE</span>
+      </nav>
+    </div>
+  </header>
 
+  <!-- Hero -->
+  <section id="home" class="hero" role="banner" aria-label="Hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        
+        <h1 class="hero-title">Building intelligent robots that see, learn, and adapt.</h1>
+        <p class="hero-subtitle">
+          Robotics, AI, and computer vision—crafted into real-world systems. Explore projects, tools, and ideas behind Robotek.
+        </p>
+        <div class="hero-actions">
+            <linearGradient id="grad" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#6EE7F9"/>
+              <stop offset="100%" stop-color="#A78BFA"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="400" height="400" fill="url(#grad)" opacity="0.08"/>
+          <!-- grid lines -->
+          <g stroke="currentColor" opacity="0.15">
+            <!-- vertical lines -->
+            <line x1="50" y1="0" x2="50" y2="400"/>
+            <line x1="100" y1="0" x2="100" y2="400"/>
+            <line x1="150" y1="0" x2="150" y2="400"/>
+            <line x1="200" y1="0" x2="200" y2="400"/>
+            <line x1="250" y1="0" x2="250" y2="400"/>
+            <line x1="300" y1="0" x2="300" y2="400"/>
+            <line x1="350" y1="0" x2="350" y2="400"/>
+            <!-- horizontal lines -->
+            <line x1="0" y1="50" x2="400" y2="50"/>
+            <line x1="0" y1="100" x2="400" y2="100"/>
+            <line x1="0" y1="150" x2="400" y2="150"/>
+            <line x1="0" y1="200" x2="400" y2="200"/>
+            <line x1="0" y1="250" x2="400" y2="250"/>
+            <line x1="0" y1="300" x2="400" y2="300"/>
+            <line x1="0" y1="350" x2="400" y2="350"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About</h2>
+          <p class="section-lead">
+            Robotek is a personal portfolio focused on robotics, AI, and computer vision—bridging research and practical engineering.
+          </p>
         </div>
-    </nav> 
-<font face="bookman old style"><b><i><u><center><h1>Bright foundation</h1></center></u></i></b></font>
-</i>
-</font>
-<b><i><h1>This Is a Laptop</h1></u></i></b>
-		<img src="bright.jpg"length="100px"width="90px">
-		<b><i><h1>This Is a Camera</h1></u></I></b>
-		<img src="flames.jpg"length="100px"width="100px">
-		<b><i><h1>This Is a Phone</h1></u></I></b>
-		<img src="biggi.jpg"length="100px"width="100px">				
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Mission</h3>
+            <p>
+              Design and deploy intelligent robotic systems that perceive their environment, make decisions, and act safely and efficiently.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Focus areas</h3>
+            <ul class="list">
+              <li><strong>Perception:</strong> real-time vision pipelines, sensor fusion, and robust detection.</li>
+              <li><strong>Learning:</strong> deep learning for recognition, tracking, and control.</li>
+              <li><strong>Autonomy:</strong> planning, navigation, and human–robot interaction.</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <h3>Values</h3>
+            <ul class="list">
+              <li><strong>Reliability:</strong> systems that work beyond the demo.</li>
+              <li><strong>Clarity:</strong> clean code, clear documentation, reproducible results.</li>
+              <li><strong>Impact:</strong> solving real problems with measurable outcomes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <p class="section-lead">
+            Selected work across robotics, AI, and computer vision. Each project highlights goals, methods, and outcomes.
+          </p>
+        </div>
+
+        <div class="cards">
+          <!-- Project 1 -->
+          <article class="card">
+            <div class="card-media" aria-hidden="true">
+              <svg viewBox="0 0 400 200" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="p1" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#34D399"/>
+                    <stop offset="100%" stop-color="#60A5FA"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="200" fill="url(#p1)" opacity="0.15"/>
+                <g stroke="currentColor" opacity="0.2">
+                  <circle cx="60" cy="60" r="30"/>
+                  <circle cx="140" cy="100" r="24"/>
+                  <circle cx="220" cy="70" r="28"/>
+                  <circle cx="300" cy="120" r="22"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Vision-based robotic arm calibration</h3>
+              <p class="card-text">
+                Automated camera–robot calibration using fiducial markers and optimization. Improved pick-and-place accuracy by reducing pose error.
+              </p>
+              <ul class="tags">
+                <li>OpenCV</li>
+                <li>Python</li>
+                <li>Optimization</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card">
+            <div class="card-media" aria-hidden="true">
+              <svg viewBox="0 0 400 200" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="p2" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#F59E0B"/>
+                    <stop offset="100%" stop-color="#A78BFA"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="200" fill="url(#p2)" opacity="0.15"/>
+                <g stroke="currentColor" opacity="0.2">
+                  <rect x="40" y="40" width="60" height="60" rx="8"/>
+                  <rect x="140" y="70" width="80" height="40" rx="8"/>
+                  <rect x="260" y="50" width="90" height="70" rx="8"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Real-time object detection for mobile robots</h3>
+              <p class="card-text">
+                Deployed lightweight CNN models for on-device detection and tracking, enabling obstacle avoidance and semantic navigation.
+              </p>
+              <ul class="tags">
+                <li>TensorFlow</li>
+                <li>ROS</li>
+                <li>Edge AI</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card">
+            <div class="card-media" aria-hidden="true">
+              <svg viewBox="0 0 400 200" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="p3" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#6EE7F9"/>
+                    <stop offset="100%" stop-color="#34D399"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="200" fill="url(#p3)" opacity="0.15"/>
+                <g stroke="currentColor" opacity="0.2">
+                  <polyline points="20,160 80,120 140,140 200,100 260,130 320,90 380,110" fill="none"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Multi-sensor fusion for indoor navigation</h3>
+              <p class="card-text">
+                Combined vision, IMU, and LiDAR for robust SLAM in dynamic environments, improving localization stability and path planning.
+              </p>
+              <ul class="tags">
+                <li>ROS</li>
+                <li>SLAM</li>
+                <li>Sensor Fusion</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Tech stack</h2>
+          <p class="section-lead">
+            Tools and frameworks used across projects—from prototyping to deployment.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">🐍</div>
+            <h3>Python</h3>
+            <p>Primary language for prototyping, data pipelines, and control scripts.</p>
+          </div>
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">🧠</div>
+            <h3>TensorFlow</h3>
+            <p>Training and deploying deep learning models for detection and tracking.</p>
+          </div>
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">🦾</div>
+            <h3>ROS</h3>
+            <p>Middleware for modular robotics systems, messaging, and integration.</p>
+          </div>
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">👁️</div>
+            <h3>OpenCV</h3>
+            <p>Computer vision primitives, camera calibration, and image processing.</p>
+          </div>
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">📦</div>
+            <h3>Docker</h3>
+            <p>Reproducible environments and portable deployments across devices.</p>
+          </div>
+          <div class="stack-item">
+            <div class="stack-icon" aria-hidden="true">☁️</div>
+            <h3>Cloud</h3>
+            <p>Model training, artifact storage, and remote monitoring pipelines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact</h2>
+          <p class="section-lead">
+            Interested in collaborating or discussing a project? Reach out below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea…" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <p class="form-note">Or email directly: <a href="mailto:your.email@example.com">adeniranoluwafemi659@gmail.com</a></p>
+            </div>
+          </form>
+
+          <div class="contact-info">
+            <h3>Links</h3>
+            <ul class="list">
+              <li><strong>GitHub:</strong> <a href="#" rel="noopener">github.com/your-handle</a></li>
+              <li><strong>LinkedIn:</strong> <a href="#" rel="noopener">linkedin.com/in/your-handle</a></li>
+              <li><strong>Location:</strong> Lagos, Nigeria</li>
+            </ul>
+            <h3>Availability</h3>
+            <p>
+              Open to freelance and research collaborations in robotics, AI, and vision. Remote or hybrid.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span class="brand-logo" aria-hidden="true">🤖</span> B.TEC
+      </p>
+      <p class="footer-copy">
+        © <span id="year"></span> Robotek. All rights reserved.
+      </p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <!-- No JS required; year fallback via HTML if needed -->
+  <script>
+    // Optional: set year without external dependencies
+    const y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+  </script>
 </body>
-<html>
+</html>
